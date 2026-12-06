@@ -1,16 +1,19 @@
-## Hi there 👋
+# HKN Works
 
-<!--
-**hknwork/hknwork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+FiveM scripts, maps and clothing packs for QBCore, Qbox and ESX servers.
 
-Here are some ideas to get you started:
+- **Store:** https://www.hknworks.com/store
+- **Free FiveM scripts:** https://www.hknworks.com/free-fivem-scripts
+- **Install guides and docs:** https://www.hknworks.com/docs
+- **Discord:** https://discord.gg/hkn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Popular
+
+| Script | Framework |
+|---|---|
+| [Clan Wars](https://www.hknworks.com/product/hkn-clan-wars) | QBCore, Qbox, ESX |
+| [Football Club](https://www.hknworks.com/product/hkn-football-club) | QBCore, Qbox, ESX |
+| [Emote Menu](https://www.hknworks.com/product/hkn-emote-menu) | Standalone |
+| [Love Menu](https://www.hknworks.com/product/hkn-love-menu) | Standalone |
+| [Handling Editor](https://www.hknworks.com/product/hkn-handling-editor) (free) | Standalone |
+| [Advanced HUD](https://www.hknworks.com/product/hkn-advanced-hud) | QBCore, ESX, Standalone |
